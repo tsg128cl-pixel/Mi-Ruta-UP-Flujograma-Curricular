@@ -1,0 +1,8 @@
+{
+  "name": "Mi Ruta UP — Flujograma Curricular",
+  "description": "Flujograma interactivo de la malla estudiantil de la Universidad del Pacífico para el seguimiento de cursos, créditos y requisitos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
